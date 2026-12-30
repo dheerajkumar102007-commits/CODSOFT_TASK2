@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Training</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Phishing Awareness Program</h1>
+        <p>Learn how to spot suspicious emails, fake login pages, and social engineering attacks.</p>
+    </header>
+
+    <main>
+        <section id="types">
+            <h2>Common Types of Phishing</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Suspicious Emails</h3>
+                    <p>Fake urgency ("Account suspended!"), mismatched sender addresses, and unexpected attachments.</p>
+                </div>
+                <div class="card">
+                    <h3>Fake Login Pages</h3>
+                    <p>Cloned websites that look identical to Google, banks, or Instagram to steal your password.</p>
+                </div>
+                <div class="card">
+                    <h3>Fraudulent Websites</h3>
+                    <p>URLs with subtle typos like <code>paypa1.com</code> instead of <code>paypal.com</code>.</p>
+                </div>
+                <div class="card">
+                    <h3>Social Engineering</h3>
+                    <p>Manipulating human emotions—fear, curiosity, or trust—to trick people into making mistakes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="case-study">
+            <h2>Real-World Example: Spot the Fake Email</h2>
+            <div class="email-box">
+                <p><strong>From:</strong> security-alert@paypa1-support.net</p>
+                <p><strong>Subject:</strong> URGENT: Your account will be locked in 2 hours!</p>
+                <p>Dear Customer, click <a href="#">here</a> immediately to verify your password and keep your account active.</p>
+            </div>
+            <p class="tip"><strong>Red Flags:</strong> Fake domain (<code>paypa1-support.net</code>), urgent threat, generic greeting ("Dear Customer"), and suspicious link.</p>
+        </section><section id="tips">
+            <h2>Practical Security Tips</h2>
+            <ul>
+                <li>Always check the sender's full email address before trusting a message.</li>
+                <li>Never click unexpected links—hover over them first or type the website address manually.</li>
+                <li>Enable Two-Factor Authentication (2FA) on all important accounts.</li>
+                <li>Be suspicious of urgent threats asking for passwords, OTPs, or money.</li>
+                <li>Report suspected phishing emails to your IT or security team immediately.</li>
+            </ul>
+        </section>
+
+        <section id="quiz">
+            <h2>Quick Phishing Quiz</h2>
+            <p id="question">Loading question...</p>
+            <div id="options"></div>
+            <p id="result"></p>
+            <button id="next-btn" onclick="nextQuestion()">Next Question</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
